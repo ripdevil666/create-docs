@@ -1,6 +1,6 @@
 {
   "$schema": "https://mintlify.com/docs.json",
-  "theme": "mint",
+  "theme": "custom",
   "name": "Tray.ai Documentation",
   "colors": {
     "primary": "#4a54f5",
